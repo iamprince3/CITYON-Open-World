@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.log
+.env
+.env.*
+*.mp4.tmp
+evidence/captures/
+evidence/recording-path.txt

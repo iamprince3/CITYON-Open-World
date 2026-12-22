@@ -1,0 +1,52 @@
+body:not(.classic) :is(#labels,#hint,#instructions,#scale,#hero,#readout,.modes,#showcase,footer span){display:none!important}
+body:not(.classic) #view:after{background:linear-gradient(#06172263,transparent 15%,transparent 84%,#05151f66)}
+body:not(.classic) header{top:21px;left:24px;right:24px;color:white}
+body:not(.classic) .brand{font-size:18px;letter-spacing:2px;text-shadow:0 1px 6px #0006}
+body:not(.classic) .brand svg{color:#c6f6d6}
+body:not(.classic) #layers{display:none}
+body:not(.classic) #tools{right:23px;top:19px;background:#102025bd;border:1px solid #ffffff42;border-radius:30px;box-shadow:none;padding:2px}
+body:not(.classic) :is(#tools,#dock,#time,#rail) :is(button,select){background:transparent;color:white;font:500 12px Arial;padding:10px 13px;border-radius:24px}
+body:not(.classic) :is(#tools,#dock,#time,#rail) :is(button,select):hover{background:#ffffff22}
+body:not(.classic) option{color:#182c28;background:white}
+body:not(.classic) #dock{left:24px;bottom:34px;transform:none;border-radius:30px;background:#0a1c21cc;border:1px solid #ffffff50;padding:3px}
+body:not(.classic) #home{display:none}
+body:not(.classic) #time{bottom:34px;background:#0a1c21cc;border:1px solid #ffffff50;border-radius:32px;padding:3px}
+body:not(.classic) #swap{display:none}
+body:not(.classic) #time input{width:103px;accent-color:#a7ead7}
+body:not(.classic) footer{font-size:9px;color:white;text-shadow:0 1px 5px #111;right:25px;bottom:9px}
+#rail{position:absolute;bottom:34px;right:24px;background:#0a1c21cc;border:1px solid #ffffff50;border-radius:32px;padding:3px}
+#filmTitle{position:absolute;top:69px;left:27px;pointer-events:none;color:white;font:500 36px Arial;letter-spacing:-1.6px;text-shadow:0 1px 8px #0008}
+@keyframes trace{0%,100%{opacity:0;clip-path:inset(0 0 100% 0)}14%,77%{opacity:1;clip-path:inset(0)}100%{clip-path:inset(0)}}
+#edition{color:white;font:10px monospace;position:absolute;left:26px;bottom:13px;text-shadow:1px 1px 4px #000;letter-spacing:1px}
+body:not(.classic) nav{display:none}
+body.options nav{display:flex;right:21px;bottom:94px}
+body.options #layers{display:block;position:absolute;top:62px;right:60px;color:#132e31}
+body.options aside{top:142px;right:80px}
+#settingsFly{position:absolute;right:80px;bottom:96px;background:#fffdf8;color:#17312d;border-radius:14px;padding:14px;z-index:3}
+#settingsFly label{display:flex;align-items:center;justify-content:space-between;font-size:12px}
+#settingsFly input{width:110px}
+#settingsFly select{background:#e8eee8}
+body:not(.classic) #panel{top:68px}
+@media(max-width:950px){body:not(.classic) #time{bottom:87px}#rail,body:not(.classic) #dock{bottom:41px}#rail{right:8px}body:not(.classic) #dock{left:8px}body:not(.classic) #tools{top:10px;right:7px}body:not(.classic) .brand{font-size:12px;letter-spacing:0}body:not(.classic) header{top:15px;left:8px}body:not(.classic) :is(#tools,#rail,#dock) :is(button,select){font-size:11px;padding:9px 7px}body:not(.classic) #district{max-width:27vw}#edition{bottom:23px;left:12px}#filmTitle{font-size:27px;left:15px}#settingsFly{bottom:140px}}
+@media(max-width:480px){body:not(.classic) #toolsMode{width:93px}body:not(.classic) #time{bottom:88px}body:not(.classic) #time input{width:76px}}
+
+#driveHUD{display:none;position:absolute;left:50%;bottom:34px;transform:translateX(-50%);background:#0a1c21d9;color:white;padding:13px 20px;border-radius:23px;font-size:12px;white-space:nowrap}
+#km{font-variant-numeric:tabular-nums;color:#a7ead7}
+body.inDrive #driveHUD{display:block}
+body.inDrive #time,body.inDrive #street{display:none}
+#adapter{display:block;max-width:245px;letter-spacing:0;font-size:10px;margin-top:12px}
+#settingsFly{max-height:calc(100% - 180px);overflow:auto}
+@media(max-width:950px){#driveHUD{bottom:88px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){#filmTitle{animation:none!important;display:none}}
+
+body:not(.classic){height:1150vh}
+body:not(.classic) #view:after{background:linear-gradient(#06151e6b,transparent 12%,transparent 84%,#07171e85)}
+body:not(.classic) #tools{backdrop-filter:blur(12px)}
+body:not(.classic) #settingsFly{box-shadow:0 7px 40px #00152230}
+body:not(.classic) #district{width:157px;text-overflow:ellipsis}
+body:not(.classic) #time{align-items:center}
+body:not(.classic) #time input{cursor:ew-resize}
+@media(max-width:480px){body:not(.classic) #district{max-width:26vw}}
+
+#filmTitle::after{content:attr(data-cue);display:block;margin-top:7px;font:500 13px Arial;letter-spacing:.3px}
+body:not(.classic) :is(button,select,input):focus-visible{outline:2px solid #6fe6ca;outline-offset:2px}

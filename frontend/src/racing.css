@@ -1,0 +1,34 @@
+#playNow{position:fixed;top:17px;left:50%;transform:translateX(-50%);background:#142326;color:#ecfff8;font:700 13px system-ui;letter-spacing:.06em;padding:10px 20px;border-radius:40px;border:1px solid #fff7;z-index:50;cursor:pointer}
+#playNow:before{content:"▶";color:#99ffcd;margin-right:9px}
+.playing #playNow{display:none}
+#play{font:500 14px/1.45 system-ui;color:#f5f8f7}
+#play:before{content:'CITYON　 /　 GAME MODE';position:absolute;top:4%;left:3%;font:italic 900 16px Arial;letter-spacing:1px;text-shadow:0 1px 5px #000;pointer-events:none}
+#play button,#play select,#play input[type=color]{background:#253438;color:#fff;border:1px solid #ffffff30;border-radius:8px;font:600 14px system-ui;padding:12px 15px;cursor:pointer;min-height:42px}
+#play button:hover,#play button:focus-visible{background:#3a5b58;outline:1px solid #83f4db}
+#play section,#welcome,#results{background:linear-gradient(135deg,#0c1b20f7,#11191ef2);border:1px solid #ffffff40;box-shadow:0 12px 44px #0005;border-radius:19px;backdrop-filter:blur(15px);max-width:92vw;padding:24px;box-sizing:border-box}
+#play section{width:420px;max-height:88vh}
+#play h2{font-size:26px;letter-spacing:-.03em;margin:4px 0 14px}
+#play .gameNav{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+#play .gameNav button{margin:1px;text-align:left}
+#play #resumeGame,#welcome button:last-child,#results button:last-child,#garagePane button:last-child{color:#10231d;background:#98f5ce}
+#play #events,#play #settingsPanel,#play #garagePane{margin-top:14px}
+#events button{display:block;width:100%;text-align:left}
+#play select option{background:#142326;color:white}
+#play #pad button{padding:8px 10px}
+#welcome,#results{position:absolute;right:4%;bottom:8%;max-width:min(420px,92vw)}
+#results{top:50%;left:50%;bottom:auto;right:auto;transform:translate(-50%,-50%);width:380px}
+#welcome small,#results small{color:#98f5ce;font-weight:700;letter-spacing:.19em}
+#play p{color:#d7e2df;line-height:1.6}
+#play>canvas{width:clamp(114px,15vw,187px);box-shadow:0 4px 30px #0005}
+#play #gauge{box-sizing:border-box;bottom:4%;right:3%;border-radius:50%;width:clamp(140px,15vw,196px);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:radial-gradient(circle,#0d1418dd 60%,transparent 61%),conic-gradient(from 220deg,#f7fbff var(--rev),#fff5 0 225deg,#e8483c 0 275deg,transparent 0);color:white;border:2px solid white;text-shadow:0 1px 3px #000;font:600 15px/1.05 Arial;padding:6px;box-shadow:0 4px 20px #0005}
+#play #gauge strong{font:italic 800 clamp(32px,3.5vw,46px)/1 Arial}
+#gauge b{border:1px solid #fffa;border-radius:6px;padding:3px 9px}
+#gauge small:last-child{color:#b5ffa6}
+#play #strip{top:4%;font:600 14px system-ui;padding:10px 18px;background:#101920dc}
+#atlas{position:absolute;inset:0;z-index:10}
+#play #atlas canvas{position:absolute;inset:0;width:100%;height:100%;border:none;border-radius:0;pointer-events:auto;cursor:crosshair}
+#atlas div,#atlas output{position:absolute;top:4%;left:50%;transform:translateX(-50%);background:#0c161eea;padding:8px;border-radius:12px;width:max-content;max-width:94vw;text-align:center}
+#atlas output{bottom:4%;top:auto;padding:12px 18px}
+@media(max-width:800px),(pointer:coarse){#play #gauge{bottom:21%;width:125px}#play:before{display:none}#play #pad{top:auto;bottom:2%}#play #strip{font-size:12px}#welcome{bottom:21%}#playNow{top:64px}#play #pad button{font-size:12px;padding:6px;min-height:34px}}
+
+body.playing #play #leaveGame{display:none!important} body.playing #game-attribution{display:block!important;position:fixed;z-index:1001;bottom:2px;left:50%;transform:translateX(-50%);padding:2px 7px;background:#101820cf;color:#eee;font:11px system-ui;pointer-events:auto} #game-attribution a{color:#fff} body:has(#game-attribution) #playNow{display:none!important}

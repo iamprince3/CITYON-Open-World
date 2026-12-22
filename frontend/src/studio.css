@@ -1,0 +1,43 @@
+#tools,#time,#panel,#instructions{position:absolute;z-index:2}
+#tools,#time{display:flex;gap:3px;align-items:center;background:#faf9f4f5;border-radius:12px;box-shadow:0 4px 24px #10282d22;padding:4px}
+#tools{top:24px;right:calc(3% + 111px)}
+#tools select,#tools button,#time button{padding:11px;font-size:12px}
+#tools #showcase{background:#196958;color:white}
+#command{background:#101820;color:white}
+#time{left:50%;transform:translateX(-50%);bottom:122px}
+#time input{width:120px}
+#panel{top:84px;right:3%;width:min(383px,94%);max-height:calc(100dvh - 126px);background:#fbfaf5fa;padding:16px 18px;overflow:auto;overscroll-behavior:contain;border-radius:16px;box-shadow:0 14px 42px #081c2630;z-index:5;font-size:13px;scrollbar-width:thin}
+#panel .toolbar,.metric,.bar{display:flex;justify-content:space-between;align-items:center;gap:4px}
+#panel>.toolbar{position:sticky;top:-16px;background:#fbfaf5;padding:10px 0;z-index:1}
+#panel .toolbar select{flex:1;min-width:0}
+#panel button,#panel select{background:#e4ece6;padding:10px;font-size:12px}
+#panel button:hover{background:#c7ded6}
+#panel #workspace{background:#132f32;color:white;font-size:15px}
+#panel #hour{width:35%}
+#panel h4{font-size:14px;margin:17px 0 7px}
+#panel p{margin:9px 0;line-height:1.46}
+#common small{display:block;margin:8px 0}
+#settings button{margin-top:5px}
+.metric,.bar{padding:5px 0;border-bottom:1px solid #15222d14;font-variant-numeric:tabular-nums}
+.bar meter{width:40%;margin-left:auto;accent-color:#2e8b70}
+.params{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.params label{font-size:12px}
+.params input{width:100%;margin-top:4px;padding:7px;background:white;border:1px solid #b8c6c1;border-radius:6px}
+#status{font-size:12px;color:#934522;position:sticky;bottom:0;background:#fbfaf5}
+#status:not(:empty){padding:8px}
+.plot{width:100%;font:11px monospace}
+#instructions{bottom:165px;left:3%;background:#132f32df;color:white;border-radius:7px;max-width:40%;padding:9px;font-size:12px;pointer-events:none}
+#instructions:empty{display:none}
+#panel:not([hidden])~#instructions{max-width:30%}
+header{pointer-events:none}
+header button,header div{pointer-events:auto}
+#hero h1{font-size:clamp(34px,4.7vw,83px)}
+#hero{max-width:65%}
+#caption{line-height:1.5}
+body.dark #hero,body.dark #hint,body.dark #readout,body.dark footer,body.dark .brand,body.dark small{color:white;text-shadow:0 1px 4px #000}
+body.dark #hero em{color:#68dfb2}
+body.dark #view:after{background:linear-gradient(#071e3844,transparent 40%,#071e3822)}
+#view:after{background:linear-gradient(#f5f3ed91,transparent 21%,transparent 80%,#f5f3ed8a)}
+@media(max-width:1150px){#tools{top:77px;right:3%}#hero{top:19%}#panel{top:124px;max-height:calc(100dvh - 148px)}}
+@media(max-width:820px){#tools{top:61px}#time{bottom:107px}#time input{width:76px}#time button{padding:8px}#hint{display:none}#readout{bottom:158px}#hero{top:127px;max-width:85%}#hero h1{font-size:34px}#instructions{bottom:220px;max-width:75%}nav{bottom:158px}#panel{top:110px;max-height:calc(100dvh - 132px)}#panel:not([hidden])~#instructions{display:none}}
+@media(max-height:630px){#hero{top:20%}#caption,#instructions,#hint{display:none}#hero h1{font-size:26px}#time{bottom:79px}#dock{bottom:20px}nav{bottom:25px}footer{bottom:3px}}

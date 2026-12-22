@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "walk_sprint_displacement": true,
+    "vehicle_selection": true,
+    "enter_vehicle": true,
+    "parking": true,
+    "exit_vehicle": true,
+    "weather_control": true,
+    "audio_context_active": true,
+    "saved_vehicle_position": true
+  },
+  "errors": []
+}

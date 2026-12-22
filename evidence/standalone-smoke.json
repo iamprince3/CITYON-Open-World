@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "direct_game_entry": true,
+    "visible_attribution": true,
+    "city_mode_hidden": true,
+    "accelerate_and_move": true,
+    "camera_change": true,
+    "full_map": true,
+    "pause_and_garage": true,
+    "garage_open": true,
+    "race_menu": true,
+    "race_completion": true,
+    "race_state": {
+      "index": 0,
+      "lap": 1,
+      "total": 1,
+      "checkpoint": 10,
+      "elapsed": 20.033333333333474,
+      "finished": true,
+      "time": 20.033333333333474,
+      "place": "Solo",
+      "laps": [
+        20.033333333333474
+      ],
+      "best": 20.033333333333474,
+      "count": 9
+    }
+  },
+  "errors": []
+}

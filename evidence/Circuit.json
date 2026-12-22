@@ -1,0 +1,19 @@
+{
+  "result": {
+    "index": 2,
+    "lap": 2,
+    "total": 2,
+    "checkpoint": 17,
+    "elapsed": 75.299999999997,
+    "finished": true,
+    "time": 75.299999999997,
+    "place": "Solo",
+    "laps": [
+      38.249999999999105,
+      37.049999999997894
+    ],
+    "best": 75.299999999997,
+    "count": 16
+  },
+  "errors": []
+}

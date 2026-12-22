@@ -1,0 +1,18 @@
+[
+  {
+    "file": "checks.json",
+    "original_sha256": "fc9877ae1a4065d341e1d3419549edde861cb34b8875475d0b9ded38f5b69196",
+    "replacement": {
+      "Infinity": 26
+    },
+    "note": "Bare nonfinite numeric tokens represent unavailable/unset values; serialized as JSON null, not a numerical result."
+  },
+  {
+    "file": "Point to point.json",
+    "original_sha256": "679144f9de01e7d9411306a4f0ae136843b73614cf761a83e05db121168138ed",
+    "replacement": {
+      "Infinity": 1
+    },
+    "note": "Bare nonfinite numeric tokens represent unavailable/unset values; serialized as JSON null, not a numerical result."
+  }
+]

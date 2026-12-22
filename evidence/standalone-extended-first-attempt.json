@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "walk_sprint_displacement": true,
+    "vehicle_selection": true,
+    "enter_vehicle": true
+  },
+  "errors": [
+    "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded."
+  ]
+}
